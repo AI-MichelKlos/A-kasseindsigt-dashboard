@@ -1,26 +1,26 @@
 {
   "meta": {
     "title": "A-kasseindsigt",
-    "updated": "2026-11-29",
-    "checkedAt": "2026-11-29T17:21:06+01:00",
+    "updated": "2026-11-30",
+    "checkedAt": "2026-11-30T10:13:27+01:00",
     "sourceStatus": {
       "AUA01": {
         "state": "ok",
         "source": "Danmarks Statistik",
         "dataset": "AUA01",
-        "latestPeriod": "2026M09",
+        "latestPeriod": "2026M10",
         "unit": "antal forsikringsaktive",
-        "checkedAt": "2026-11-29T17:20:26+01:00",
-        "sourceUpdated": "2026-10-30T08:00:00"
+        "checkedAt": "2026-11-30T10:13:03+01:00",
+        "sourceUpdated": "2026-11-30T08:00:00"
       },
       "AUP03": {
         "state": "ok",
         "source": "Danmarks Statistik",
         "dataset": "AUP03",
-        "latestPeriod": "2026M09",
+        "latestPeriod": "2026M10",
         "unit": "pct. fuldtidsledige af samtlige forsikrede",
-        "checkedAt": "2026-11-29T17:20:47+01:00",
-        "sourceUpdated": "2026-10-30T08:00:00",
+        "checkedAt": "2026-11-30T10:13:07+01:00",
+        "sourceUpdated": "2026-11-30T08:00:00",
         "note": "foreloebig opgoerelse"
       },
       "jobDagpenge": {
@@ -29,7 +29,7 @@
         "dataset": "y01a02",
         "latestPeriod": "2026M10",
         "unit": "personer og fuldtidspersoner",
-        "checkedAt": "2026-11-29T17:20:58+01:00"
+        "checkedAt": "2026-11-30T10:13:16+01:00"
       },
       "jobDimittend": {
         "state": "ok",
@@ -37,7 +37,7 @@
         "dataset": "y01dia02",
         "latestPeriod": "2026M10",
         "unit": "personer og pct.",
-        "checkedAt": "2026-11-29T17:21:02+01:00"
+        "checkedAt": "2026-11-30T10:13:20+01:00"
       },
       "jobDagpengeforbrug": {
         "state": "ok",
@@ -45,7 +45,7 @@
         "dataset": "y01a12",
         "latestPeriod": "2026M09",
         "unit": "personer efter forbrugt dagpengeperiode",
-        "checkedAt": "2026-11-29T17:21:42+01:00"
+        "checkedAt": "2026-11-30T10:14:18+01:00"
       },
       "jobOverlevelse": {
         "state": "ok",
@@ -53,7 +53,7 @@
         "dataset": "y01b01",
         "latestPeriod": "2025Q03",
         "unit": "pct. fortsat på dagpenge uden tilbagefald",
-        "checkedAt": "2026-11-29T17:21:44+01:00"
+        "checkedAt": "2026-11-30T10:14:21+01:00"
       },
       "jobStatusAfter": {
         "state": "ok",
@@ -61,7 +61,7 @@
         "dataset": "y01b15",
         "latestPeriod": "2026Q01",
         "unit": "pct. efter arbejdsmarkedsstatus 3 mdr. efter afsluttet forløb",
-        "checkedAt": "2026-11-29T17:21:47+01:00"
+        "checkedAt": "2026-11-30T10:14:25+01:00"
       },
       "jobTalkForms": {
         "state": "ok",
@@ -69,7 +69,7 @@
         "dataset": "smt02",
         "latestPeriod": "2026M09",
         "unit": "antal jobsamtaler efter samtaleform",
-        "checkedAt": "2026-11-29T17:21:12+01:00",
+        "checkedAt": "2026-11-30T10:13:35+01:00",
         "note": "Omfatter jobsamtaler afholdt i a-kassen med personer, der modtog a-dagpenge på samtaletidspunktet. Serien findes fra januar 2024."
       },
       "jobAfterlon": {
@@ -78,7 +78,7 @@
         "dataset": "y28a02",
         "latestPeriod": "2026M10",
         "unit": "personer og fuldtidspersoner på efterløn",
-        "checkedAt": "2026-11-29T17:21:16+01:00"
+        "checkedAt": "2026-11-30T10:13:40+01:00"
       },
       "jobAfterlonContrib": {
         "state": "ok",
@@ -86,7 +86,7 @@
         "dataset": "y28a15",
         "latestPeriod": "2025Y01",
         "unit": "antal og pct. efterlønsbidragsbetalere blandt dagpengeforsikrede",
-        "checkedAt": "2026-11-29T17:21:24+01:00",
+        "checkedAt": "2026-11-30T10:13:53+01:00",
         "note": "Opgøres én gang årligt pr. 1. september, dog 1. november i 2012."
       },
       "jobLongTerm": {
@@ -95,7 +95,7 @@
         "dataset": "y25i09",
         "latestPeriod": "2026M10",
         "unit": "antal langtidsledige personer på a-dagpenge",
-        "checkedAt": "2026-11-29T17:21:30+01:00",
+        "checkedAt": "2026-11-30T10:14:00+01:00",
         "note": "Langtidsledige har været ledige eller aktiverede mindst 80 pct. af de seneste 12 måneder."
       },
       "jobExhaustedRights": {
@@ -104,7 +104,7 @@
         "dataset": "y01ud01di",
         "latestPeriod": "2026M08",
         "unit": "antal personer med opbrugt dagpengeret fordelt på dimittender og øvrige ledige",
-        "checkedAt": "2026-11-29T17:21:34+01:00",
+        "checkedAt": "2026-11-30T10:14:05+01:00",
         "note": "A-kassefordelingen følger seneste udbetalende a-kasse. Grupperne er Jobindsats' kategorier 1 års dimittendret, Øvrige dimittender og Øvrige ledige. Opdelingen udgives kun for hele landet."
       },
       "jobSanctions": {
@@ -113,7 +113,7 @@
         "dataset": "y01h01",
         "latestPeriod": "2026Q02",
         "unit": "antal rådighedssanktioner, pct. sanktionerede og gennemsnit pr. sanktioneret ledig",
-        "checkedAt": "2026-11-29T17:21:41+01:00",
+        "checkedAt": "2026-11-30T10:14:16+01:00",
         "note": "Databrud: 2019-2020 omfatter kun bestemte sager rejst via jobcentrene; fra 1. kvt. 2021 indgår også sager rejst af a-kasserne selv."
       },
       "jobCompletedDuration": {
@@ -122,7 +122,7 @@
         "dataset": "y01a27",
         "latestPeriod": "2026M09",
         "unit": "antal afsluttede a-dagpengeforløb efter varighed og gennemsnitlig varighed i uger",
-        "checkedAt": "2026-11-29T17:21:50+01:00",
+        "checkedAt": "2026-11-30T10:14:30+01:00",
         "note": "Et forløb er afsluttet, når der følger en sammenhængende kalendermåned uden udbetaling af a-dagpenge."
       },
       "jobJobSearch": {
@@ -132,7 +132,7 @@
         "latestPeriod": "2026M07",
         "unit": "pct. dagpengemodtagere med mindst én jobansøgning i måneden",
         "note": "Manuel eksport i data/raw/jobsearch fra rapporten Dagpengemodtageres jobsøgning. Der er ikke et Jobindsats API-tabel for målingen. Seneste filer: 202607-fordeling.xlsx og 202607-tabel.xlsx.",
-        "checkedAt": "2026-11-29T17:21:50+01:00",
+        "checkedAt": "2026-11-30T10:14:31+01:00",
         "reportUrl": "https://jobindsats.dk/rapportbank/rapporter/dagpengemodtageres-jobsogning/",
         "manual": true
       }
@@ -156,7 +156,7 @@
         "jobCompletedDuration"
       ],
       "failed": [],
-      "checkedAt": "2026-11-29T17:21:50+01:00"
+      "checkedAt": "2026-11-30T10:14:30+01:00"
     },
     "methodNotes": [
       "Rå antal vises for den valgte a-kasse alene. Indeks, procenter og andele kan sammenlignes med I alt og flere valgte a-kasser.",
@@ -534,7 +534,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           2177350,
@@ -852,45 +853,46 @@
           2279662,
           2281004,
           2282708,
-          2281481,
-          2287358,
-          2302698
+          2279509,
+          2285124,
+          2300650,
+          2305080
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 145995
+          "value": 146570
         },
         {
           "label": "25-29 år",
-          "value": 265703
+          "value": 265876
         },
         {
           "label": "30-39 år",
-          "value": 572786
+          "value": 574277
         },
         {
           "label": "40-49 år",
-          "value": 482155
+          "value": 482287
         },
         {
           "label": "50-59 år",
-          "value": 541644
+          "value": 540458
         },
         {
           "label": "60 år og derover",
-          "value": 294415
+          "value": 295612
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 1138344
+          "value": 1139601
         },
         {
           "label": "Kvinder",
-          "value": 1164354
+          "value": 1165479
         }
       ],
       "jobindsats": {
@@ -3845,7 +3847,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           3.8,
@@ -3958,6 +3961,7 @@
           3.3,
           3.5,
           3.5,
+          3.3,
           3.3
         ]
       },
@@ -4285,7 +4289,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           162435,
@@ -4603,45 +4608,46 @@
           155626,
           155292,
           155163,
-          154977,
-          155446,
-          157600
+          154695,
+          155164,
+          157284,
+          157847
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 14036
+          "value": 14168
         },
         {
           "label": "25-29 år",
-          "value": 21686
+          "value": 21771
         },
         {
           "label": "30-39 år",
-          "value": 40918
+          "value": 41021
         },
         {
           "label": "40-49 år",
-          "value": 30927
+          "value": 30955
         },
         {
           "label": "50-59 år",
-          "value": 30962
+          "value": 30834
         },
         {
           "label": "60 år og derover",
-          "value": 19071
+          "value": 19098
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 70077
+          "value": 70214
         },
         {
           "label": "Kvinder",
-          "value": 87523
+          "value": 87633
         }
       ],
       "jobindsats": {
@@ -7518,7 +7524,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           3.8,
@@ -7631,6 +7638,7 @@
           3.6,
           4,
           3.9,
+          3.4,
           3.4
         ]
       },
@@ -7964,7 +7972,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           21280,
@@ -8282,45 +8291,46 @@
           47547,
           47793,
           47990,
-          48538,
-          48779,
-          49089
+          48525,
+          48764,
+          49075,
+          49392
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 1795
+          "value": 1817
         },
         {
           "label": "25-29 år",
-          "value": 3875
+          "value": 3952
         },
         {
           "label": "30-39 år",
-          "value": 10923
+          "value": 11013
         },
         {
           "label": "40-49 år",
-          "value": 11623
+          "value": 11701
         },
         {
           "label": "50-59 år",
-          "value": 13795
+          "value": 13800
         },
         {
           "label": "60 år og derover",
-          "value": 7078
+          "value": 7109
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 28558
+          "value": 28799
         },
         {
           "label": "Kvinder",
-          "value": 20531
+          "value": 20593
         }
       ],
       "jobindsats": {
@@ -11192,7 +11202,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           3,
@@ -11305,6 +11316,7 @@
           3.3,
           3.2,
           3.4,
+          3.3,
           3.3
         ]
       },
@@ -11638,7 +11650,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           0,
@@ -11956,45 +11969,46 @@
           316481,
           317616,
           319254,
-          319049,
-          321870,
-          328549
+          318930,
+          321705,
+          328408,
+          330042
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 25058
+          "value": 24935
         },
         {
           "label": "25-29 år",
-          "value": 62771
+          "value": 63098
         },
         {
           "label": "30-39 år",
-          "value": 108906
+          "value": 109767
         },
         {
           "label": "40-49 år",
-          "value": 62097
+          "value": 62335
         },
         {
           "label": "50-59 år",
-          "value": 47580
+          "value": 47578
         },
         {
           "label": "60 år og derover",
-          "value": 22137
+          "value": 22329
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 172474
+          "value": 173211
         },
         {
           "label": "Kvinder",
-          "value": 156075
+          "value": 156831
         }
       ],
       "jobindsats": {
@@ -14875,7 +14889,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           4.3,
@@ -14988,7 +15003,8 @@
           3.6,
           4.4,
           4.6,
-          4
+          4,
+          3.8
         ]
       },
       "sourceNames": {
@@ -15321,7 +15337,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           136076,
@@ -15639,45 +15656,46 @@
           133112,
           133098,
           133393,
-          133676,
-          133645,
-          133828
+          133408,
+          133370,
+          133555,
+          133619
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 3394
+          "value": 3350
         },
         {
           "label": "25-29 år",
-          "value": 8450
+          "value": 8405
         },
         {
           "label": "30-39 år",
-          "value": 29661
+          "value": 29652
         },
         {
           "label": "40-49 år",
-          "value": 30339
+          "value": 30297
         },
         {
           "label": "50-59 år",
-          "value": 39099
+          "value": 38958
         },
         {
           "label": "60 år og derover",
-          "value": 22885
+          "value": 22957
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 84755
+          "value": 84685
         },
         {
           "label": "Kvinder",
-          "value": 49073
+          "value": 48934
         }
       ],
       "jobindsats": {
@@ -18558,7 +18576,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           2.8,
@@ -18671,7 +18690,8 @@
           3.4,
           3.2,
           3.3,
-          3.2
+          3.3,
+          3.5
         ]
       },
       "sourceNames": {
@@ -19004,7 +19024,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           49638,
@@ -19322,45 +19343,46 @@
           58466,
           58439,
           58362,
-          58255,
-          58110,
-          58419
+          58215,
+          58064,
+          58370,
+          58626
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 2718
+          "value": 2876
         },
         {
           "label": "25-29 år",
-          "value": 6840
+          "value": 6892
         },
         {
           "label": "30-39 år",
-          "value": 16565
+          "value": 16556
         },
         {
           "label": "40-49 år",
-          "value": 13225
+          "value": 13230
         },
         {
           "label": "50-59 år",
-          "value": 12866
+          "value": 12869
         },
         {
           "label": "60 år og derover",
-          "value": 6205
+          "value": 6203
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 10620
+          "value": 10672
         },
         {
           "label": "Kvinder",
-          "value": 47799
+          "value": 47954
         }
       ],
       "jobindsats": {
@@ -22228,7 +22250,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           4.1,
@@ -22341,7 +22364,8 @@
           1.6,
           2.1,
           1.7,
-          1.5
+          1.5,
+          1.3
         ]
       },
       "sourceNames": {
@@ -22674,7 +22698,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           0,
@@ -22992,45 +23017,46 @@
           207223,
           207775,
           208535,
-          209080,
-          210166,
-          210937
+          208775,
+          209865,
+          210629,
+          210810
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 14970
+          "value": 14875
         },
         {
           "label": "25-29 år",
-          "value": 25520
+          "value": 25344
         },
         {
           "label": "30-39 år",
-          "value": 60573
+          "value": 60608
         },
         {
           "label": "40-49 år",
-          "value": 49137
+          "value": 49143
         },
         {
           "label": "50-59 år",
-          "value": 43142
+          "value": 43063
         },
         {
           "label": "60 år og derover",
-          "value": 17595
+          "value": 17777
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 119059
+          "value": 118957
         },
         {
           "label": "Kvinder",
-          "value": 91878
+          "value": 91853
         }
       ],
       "jobindsats": {
@@ -25911,7 +25937,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           4,
@@ -26024,7 +26051,8 @@
           3.4,
           3.3,
           3.5,
-          3.3
+          3.3,
+          3.4
         ]
       },
       "sourceNames": {
@@ -26357,7 +26385,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           0,
@@ -26675,45 +26704,46 @@
           48640,
           48639,
           48632,
-          48700,
-          48737,
-          48862
+          48633,
+          48677,
+          48799,
+          48864
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 4956
+          "value": 4963
         },
         {
           "label": "25-29 år",
-          "value": 5451
+          "value": 5436
         },
         {
           "label": "30-39 år",
-          "value": 11282
+          "value": 11300
         },
         {
           "label": "40-49 år",
-          "value": 9747
+          "value": 9722
         },
         {
           "label": "50-59 år",
-          "value": 11391
+          "value": 11390
         },
         {
           "label": "60 år og derover",
-          "value": 6035
+          "value": 6053
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 41242
+          "value": 41225
         },
         {
           "label": "Kvinder",
-          "value": 7620
+          "value": 7639
         }
       ],
       "jobindsats": {
@@ -29589,7 +29619,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           3.4,
@@ -29702,6 +29733,7 @@
           2.4,
           2.2,
           2.2,
+          2.1,
           2.1
         ]
       },
@@ -30035,7 +30067,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           50928,
@@ -30353,45 +30386,46 @@
           96420,
           96522,
           96642,
-          96510,
-          96360,
-          96515
+          96493,
+          96341,
+          96496,
+          96710
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 3142
+          "value": 3257
         },
         {
           "label": "25-29 år",
-          "value": 14176
+          "value": 14208
         },
         {
           "label": "30-39 år",
-          "value": 27722
+          "value": 27723
         },
         {
           "label": "40-49 år",
-          "value": 20451
+          "value": 20499
         },
         {
           "label": "50-59 år",
-          "value": 19916
+          "value": 19893
         },
         {
           "label": "60 år og derover",
-          "value": 11108
+          "value": 11130
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 8899
+          "value": 8932
         },
         {
           "label": "Kvinder",
-          "value": 87616
+          "value": 87778
         }
       ],
       "jobindsats": {
@@ -33195,7 +33229,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           1.5,
@@ -33308,7 +33343,8 @@
           1.6,
           2,
           1.8,
-          1.5
+          1.5,
+          1.3
         ]
       },
       "sourceNames": {
@@ -33641,7 +33677,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           167883,
@@ -33959,45 +33996,46 @@
           127866,
           127847,
           127805,
-          127640,
-          127747,
-          127772
+          127635,
+          127656,
+          127685,
+          127812
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 5640
+          "value": 5662
         },
         {
           "label": "25-29 år",
-          "value": 8217
+          "value": 8211
         },
         {
           "label": "30-39 år",
-          "value": 25458
+          "value": 25473
         },
         {
           "label": "40-49 år",
-          "value": 27661
+          "value": 27708
         },
         {
           "label": "50-59 år",
-          "value": 36458
+          "value": 36328
         },
         {
           "label": "60 år og derover",
-          "value": 24338
+          "value": 24430
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 21160
+          "value": 21226
         },
         {
           "label": "Kvinder",
-          "value": 106612
+          "value": 106586
         }
       ],
       "jobindsats": {
@@ -36878,7 +36916,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           2.8,
@@ -36991,7 +37030,8 @@
           1.7,
           1.5,
           1.7,
-          1.3
+          1.3,
+          1.8
         ]
       },
       "sourceNames": {
@@ -37324,7 +37364,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           0,
@@ -37642,45 +37683,46 @@
           205009,
           204921,
           205002,
-          204720,
-          204800,
-          204982
+          204665,
+          204745,
+          204945,
+          204890
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 19180
+          "value": 19300
         },
         {
           "label": "25-29 år",
-          "value": 18566
+          "value": 18543
         },
         {
           "label": "30-39 år",
-          "value": 41005
+          "value": 41094
         },
         {
           "label": "40-49 år",
-          "value": 40025
+          "value": 39994
         },
         {
           "label": "50-59 år",
-          "value": 50684
+          "value": 50420
         },
         {
           "label": "60 år og derover",
-          "value": 35522
+          "value": 35539
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 154554
+          "value": 154511
         },
         {
           "label": "Kvinder",
-          "value": 50428
+          "value": 50379
         }
       ],
       "jobindsats": {
@@ -40561,7 +40603,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           3.7,
@@ -40674,7 +40717,8 @@
           3.7,
           3.4,
           3.5,
-          3.5
+          3.5,
+          3.7
         ]
       },
       "sourceNames": {
@@ -41007,7 +41051,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           293414,
@@ -41325,45 +41370,46 @@
           175527,
           175159,
           174762,
-          174401,
-          174568,
-          175640
+          174288,
+          174379,
+          175440,
+          175788
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 14791
+          "value": 14869
         },
         {
           "label": "25-29 år",
-          "value": 19769
+          "value": 19782
         },
         {
           "label": "30-39 år",
-          "value": 37293
+          "value": 37426
         },
         {
           "label": "40-49 år",
-          "value": 31666
+          "value": 31645
         },
         {
           "label": "50-59 år",
-          "value": 45080
+          "value": 44909
         },
         {
           "label": "60 år og derover",
-          "value": 27041
+          "value": 27157
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 48096
+          "value": 48175
         },
         {
           "label": "Kvinder",
-          "value": 127544
+          "value": 127613
         }
       ],
       "jobindsats": {
@@ -44244,7 +44290,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           4.3,
@@ -44357,7 +44404,8 @@
           3.6,
           3.6,
           3.8,
-          3.6
+          3.6,
+          3.5
         ]
       },
       "sourceNames": {
@@ -44690,7 +44738,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           0,
@@ -45008,45 +45057,46 @@
           24285,
           24209,
           24175,
-          24112,
-          24076,
-          24092
+          24107,
+          24071,
+          24086,
+          24115
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 555
+          "value": 577
         },
         {
           "label": "25-29 år",
-          "value": 2874
+          "value": 2862
         },
         {
           "label": "30-39 år",
-          "value": 7432
+          "value": 7441
         },
         {
           "label": "40-49 år",
-          "value": 5689
+          "value": 5685
         },
         {
           "label": "50-59 år",
-          "value": 4902
+          "value": 4905
         },
         {
           "label": "60 år og derover",
-          "value": 2640
+          "value": 2645
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 8990
+          "value": 9026
         },
         {
           "label": "Kvinder",
-          "value": 15102
+          "value": 15089
         }
       ],
       "jobindsats": {
@@ -47915,7 +47965,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           7,
@@ -48028,7 +48079,8 @@
           6.3,
           6.8,
           7.2,
-          6.3
+          6.3,
+          6.6
         ]
       },
       "sourceNames": {
@@ -48361,7 +48413,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           136742,
@@ -48679,45 +48732,46 @@
           142579,
           142535,
           142420,
-          142231,
-          142265,
-          142594
+          142033,
+          142084,
+          142423,
+          142476
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 7610
+          "value": 7561
         },
         {
           "label": "25-29 år",
-          "value": 11107
+          "value": 11155
         },
         {
           "label": "30-39 år",
-          "value": 31292
+          "value": 31247
         },
         {
           "label": "40-49 år",
-          "value": 34655
+          "value": 34578
         },
         {
           "label": "50-59 år",
-          "value": 38699
+          "value": 38592
         },
         {
           "label": "60 år og derover",
-          "value": 19231
+          "value": 19343
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 72799
+          "value": 72859
         },
         {
           "label": "Kvinder",
-          "value": 69795
+          "value": 69617
         }
       ],
       "jobindsats": {
@@ -51598,7 +51652,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           4.7,
@@ -51711,7 +51766,8 @@
           4.4,
           4.2,
           4.4,
-          4.2
+          4.2,
+          4.3
         ]
       },
       "sourceNames": {
@@ -52044,7 +52100,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           50234,
@@ -52362,45 +52419,46 @@
           69337,
           70334,
           70322,
-          70114,
-          69918,
-          69943
+          70109,
+          69911,
+          69935,
+          69857
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 1052
+          "value": 1017
         },
         {
           "label": "25-29 år",
-          "value": 6531
+          "value": 6471
         },
         {
           "label": "30-39 år",
-          "value": 16456
+          "value": 16463
         },
         {
           "label": "40-49 år",
-          "value": 17147
+          "value": 17134
         },
         {
           "label": "50-59 år",
-          "value": 20471
+          "value": 20473
         },
         {
           "label": "60 år og derover",
-          "value": 8286
+          "value": 8299
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 21799
+          "value": 21787
         },
         {
           "label": "Kvinder",
-          "value": 48144
+          "value": 48070
         }
       ],
       "jobindsats": {
@@ -55268,7 +55326,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           3.9,
@@ -55381,7 +55440,8 @@
           2.2,
           3.5,
           2.4,
-          2
+          2,
+          1.9
         ]
       },
       "sourceNames": {
@@ -55714,7 +55774,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           77682,
@@ -56032,45 +56093,46 @@
           123949,
           124003,
           124084,
-          124006,
-          124090,
-          124237
+          123988,
+          124072,
+          124204,
+          124260
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 327
+          "value": 335
         },
         {
           "label": "25-29 år",
-          "value": 2060
+          "value": 2049
         },
         {
           "label": "30-39 år",
-          "value": 17752
+          "value": 17713
         },
         {
           "label": "40-49 år",
-          "value": 31516
+          "value": 31433
         },
         {
           "label": "50-59 år",
-          "value": 48734
+          "value": 48725
         },
         {
           "label": "60 år og derover",
-          "value": 23848
+          "value": 24005
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 81989
+          "value": 81953
         },
         {
           "label": "Kvinder",
-          "value": 42248
+          "value": 42307
         }
       ],
       "jobindsats": {
@@ -58947,7 +59009,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           2.1,
@@ -59060,7 +59123,8 @@
           2.9,
           2.8,
           3,
-          3.1
+          3.1,
+          3
         ]
       },
       "sourceNames": {
@@ -59393,7 +59457,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           36474,
@@ -59711,45 +59776,46 @@
           83551,
           83456,
           83413,
-          83326,
-          84687,
-          85701
+          83093,
+          84453,
+          85535,
+          85792
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 6757
+          "value": 6760
         },
         {
           "label": "25-29 år",
-          "value": 15721
+          "value": 15710
         },
         {
           "label": "30-39 år",
-          "value": 23291
+          "value": 23361
         },
         {
           "label": "40-49 år",
-          "value": 17187
+          "value": 17130
         },
         {
           "label": "50-59 år",
-          "value": 17222
+          "value": 17275
         },
         {
           "label": "60 år og derover",
-          "value": 5523
+          "value": 5556
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 28343
+          "value": 28312
         },
         {
           "label": "Kvinder",
-          "value": 57358
+          "value": 57480
         }
       ],
       "jobindsats": {
@@ -62622,7 +62688,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           7.1,
@@ -62733,9 +62800,10 @@
           4.6,
           4.4,
           4.5,
-          5.6,
           5.7,
-          5.1
+          5.7,
+          5.1,
+          5
         ]
       },
       "sourceNames": {
@@ -63068,7 +63136,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           106413,
@@ -63386,45 +63455,46 @@
           63740,
           63521,
           63382,
-          63349,
-          63385,
-          63486
+          63285,
+          63264,
+          63357,
+          63682
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 6933
+          "value": 7071
         },
         {
           "label": "25-29 år",
-          "value": 6607
+          "value": 6603
         },
         {
           "label": "30-39 år",
-          "value": 12759
+          "value": 12799
         },
         {
           "label": "40-49 år",
-          "value": 10889
+          "value": 10911
         },
         {
           "label": "50-59 år",
-          "value": 15813
+          "value": 15754
         },
         {
           "label": "60 år og derover",
-          "value": 10485
+          "value": 10544
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 60763
+          "value": 60920
         },
         {
           "label": "Kvinder",
-          "value": 2723
+          "value": 2762
         }
       ],
       "jobindsats": {
@@ -66305,7 +66375,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           2.4,
@@ -66417,6 +66488,7 @@
           2.1,
           2,
           2,
+          2.2,
           2.2,
           2.2
         ]
@@ -66751,7 +66823,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           0,
@@ -67069,45 +67142,46 @@
           79126,
           79024,
           78916,
-          78757,
-          78744,
-          78898
+          78657,
+          78646,
+          78787,
+          78799
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 3798
+          "value": 3784
         },
         {
           "label": "25-29 år",
-          "value": 8475
+          "value": 8428
         },
         {
           "label": "30-39 år",
-          "value": 19515
+          "value": 19553
         },
         {
           "label": "40-49 år",
-          "value": 15197
+          "value": 15176
         },
         {
           "label": "50-59 år",
-          "value": 19749
+          "value": 19683
         },
         {
           "label": "60 år og derover",
-          "value": 12164
+          "value": 12175
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 51495
+          "value": 51428
         },
         {
           "label": "Kvinder",
-          "value": 27403
+          "value": 27371
         }
       ],
       "jobindsats": {
@@ -69984,9 +70058,11 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
+          0,
           0,
           0,
           0,
@@ -70430,7 +70506,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           23665,
@@ -70748,45 +70825,46 @@
           66821,
           66559,
           66331,
-          66070,
-          66125,
-          67598
+          66047,
+          66096,
+          67539,
+          67553
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 7052
+          "value": 6945
         },
         {
           "label": "25-29 år",
-          "value": 11596
+          "value": 11549
         },
         {
           "label": "30-39 år",
-          "value": 21781
+          "value": 21846
         },
         {
           "label": "40-49 år",
-          "value": 12087
+          "value": 12126
         },
         {
           "label": "50-59 år",
-          "value": 10931
+          "value": 10885
         },
         {
           "label": "60 år og derover",
-          "value": 4151
+          "value": 4202
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 32623
+          "value": 32603
         },
         {
           "label": "Kvinder",
-          "value": 34975
+          "value": 34950
         }
       ],
       "jobindsats": {
@@ -73655,7 +73733,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           5.5,
@@ -73768,7 +73847,8 @@
           4,
           4.6,
           4.8,
-          4.3
+          4.3,
+          4.1
         ]
       },
       "sourceNames": {
@@ -74101,7 +74181,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           26489,
@@ -74419,45 +74500,46 @@
           33845,
           33763,
           33685,
-          33618,
-          33533,
-          33560
+          33579,
+          33494,
+          33704,
+          33747
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 1214
+          "value": 1394
         },
         {
           "label": "25-29 år",
-          "value": 3292
+          "value": 3294
         },
         {
           "label": "30-39 år",
-          "value": 7586
+          "value": 7594
         },
         {
           "label": "40-49 år",
-          "value": 6961
+          "value": 6960
         },
         {
           "label": "50-59 år",
-          "value": 9044
+          "value": 9048
         },
         {
           "label": "60 år og derover",
-          "value": 5463
+          "value": 5457
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 8593
+          "value": 8634
         },
         {
           "label": "Kvinder",
-          "value": 24967
+          "value": 25113
         }
       ],
       "jobindsats": {
@@ -77271,7 +77353,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           3.5,
@@ -77384,7 +77467,8 @@
           1.9,
           2.2,
           2,
-          1.9
+          1.8,
+          1.8
         ]
       },
       "sourceNames": {
@@ -77717,7 +77801,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           31038,
@@ -78035,45 +78120,46 @@
           20512,
           20499,
           20440,
-          20352,
-          20307,
-          20396
+          20349,
+          20303,
+          20394,
+          20399
         ]
       },
       "profileAge": [
         {
           "label": "16-24 år",
-          "value": 1017
+          "value": 1054
         },
         {
           "label": "25-29 år",
-          "value": 2119
+          "value": 2113
         },
         {
           "label": "30-39 år",
-          "value": 4616
+          "value": 4627
         },
         {
           "label": "40-49 år",
-          "value": 3929
+          "value": 3925
         },
         {
           "label": "50-59 år",
-          "value": 5106
+          "value": 5076
         },
         {
           "label": "60 år og derover",
-          "value": 3609
+          "value": 3604
         }
       ],
       "profileSex": [
         {
           "label": "Mænd",
-          "value": 11456
+          "value": 11472
         },
         {
           "label": "Kvinder",
-          "value": 8940
+          "value": 8927
         }
       ],
       "jobindsats": {
@@ -80936,7 +81022,8 @@
           "2026M06",
           "2026M07",
           "2026M08",
-          "2026M09"
+          "2026M09",
+          "2026M10"
         ],
         "values": [
           5.9,
@@ -81049,7 +81136,8 @@
           4.5,
           4.9,
           4.9,
-          4.6
+          4.6,
+          4.3
         ]
       },
       "sourceNames": {
