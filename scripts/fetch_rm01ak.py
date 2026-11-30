@@ -75,9 +75,13 @@ def main() -> None:
         raise ValueError(f"Målingskolonner ændret: {api.columns(funds_rows)}")
 
     config = json.loads(CONFIG.read_text(encoding="utf-8"))["funds"]
-    names = {api.norm(item["jobindsatsName"]): item for item in config}
-    if len(names) != len(config):
-        raise ValueError("Dublerede a-kassenavne i navnebroen")
+    names = {}
+    for item in config:
+        for source_name in (item["jobindsatsName"], item["dakName"]):
+            key = api.norm(source_name)
+            if key in names and names[key] is not item:
+                raise ValueError(f"Dubleret a-kassealias i navnebroen: {source_name}")
+            names[key] = item
     funds = {"TOTAL": {"short": "I alt", "name": "A-kasser i alt"}}
     funds.update({item["starCode"]: {"short": item["dakShort"], "name": item["dakName"]} for item in config})
     def empty_view() -> dict:
