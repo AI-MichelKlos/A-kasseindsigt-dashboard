@@ -1,7 +1,7 @@
 {
-  "state": "failed",
-  "dateDK": "2026-11-29",
-  "checkedAt": "2026-11-29T16:22:40+00:00",
+  "state": "ok",
+  "dateDK": "2026-11-30",
+  "checkedAt": "2026-11-30T09:07:38+00:00",
   "source": "Jobindsats.dk",
   "dataset": "rm01ak"
 }
