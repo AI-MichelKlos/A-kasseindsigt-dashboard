@@ -10,7 +10,8 @@ on:
       - scripts/build_rm01ak_summary.py
       - .github/workflows/update-rm01ak.yml
   schedule:
-    - cron: "23 7,8,9,10 * * *"
+    - cron: "0 8 * * 1-5"
+      timezone: "Europe/Copenhagen"
 
 permissions:
   contents: write
@@ -37,7 +38,7 @@ jobs:
           fi
           today="$(TZ=Europe/Copenhagen date +'%F')"
           hour="$(TZ=Europe/Copenhagen date +'%H')"
-          if [ "$((10#$hour))" -lt 9 ] || { grep -Fq '"state": "ok"' status/rm01ak.json 2>/dev/null && grep -Fq "\"dateDK\": \"$today\"" status/rm01ak.json 2>/dev/null; }; then
+          if [ "$((10#$hour))" -lt 8 ] || { grep -Fq '"state": "ok"' status/rm01ak.json 2>/dev/null && grep -Fq "\"dateDK\": \"$today\"" status/rm01ak.json 2>/dev/null; }; then
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
