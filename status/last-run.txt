@@ -1,4 +1,4 @@
 status: fejl
-tid_utc: 2026-12-14T09:26:33Z
-dato_dk: 2026-12-14
+tid_utc: 2026-12-15T03:26:13Z
+dato_dk: 2026-12-15
 fejl:  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/home/runner/work/A-kasseindsigt-dashboard/A-kasseindsigt-dashboard/scripts/jobindsats_api.py", line 97, in get raise RuntimeError(f"Jobindsats-kald fejlede: {last}") RuntimeError: Jobindsats-kald fejlede: <urlopen error timed out> Traceback (most recent call last): File "/home/runner/work/A-kasseindsigt-dashboard/A-kasseindsigt-dashboard/scripts/run_update.py", line 351, in <module> main() File "/home/runner/work/A-kasseindsigt-dashboard/A-kasseindsigt-dashboard/scripts/run_update.py", line 316, in main subprocess.run([sys.executable, str(BASE / "scripts" / "fetch_sources.py")], check=True) File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run raise CalledProcessError(retcode, process.args, subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/A-kasseindsigt-dashboard/A-kasseindsigt-dashboard/scripts/fetch_sources.py']' returned non-zero exit status 1. 
